@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CarClarity</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-blue-600 text-white font-sans min-h-screen">
+  <main class="p-6 max-w-3xl mx-auto mt-10 bg-white text-blue-900 rounded shadow-lg">
+    <h1 class="text-2xl font-bold mb-4">Get Your Car’s Market Value</h1>
+    <div class="space-y-4 mb-4">
+      <input id="yearInput" type="number" placeholder="Year (e.g., 2022)" class="p-2 rounded w-full border" />
+      <input id="makeInput" type="text" placeholder="Make (e.g., Toyota)" class="p-2 rounded w-full border" />
+      <input id="modelInput" type="text" placeholder="Model (e.g., Camry)" class="p-2 rounded w-full border" />
+      <button id="valueSearchBtn" class="bg-blue-700 text-white px-4 py-2 rounded hover:bg-blue-800">Get Value</button>
+    </div>
+    <div id="valueOutput" class="mt-4"></div>
+  </main>
+</body>
+</html>
